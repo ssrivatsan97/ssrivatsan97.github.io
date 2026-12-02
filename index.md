@@ -21,5 +21,7 @@ I obtained my PhD from Stanford University advised by [Prof. David Tse](https://
 
 Please look at my [projects](/projects) to know about my research and publications.
 
-I am also a violinist and singer in the Carnatic (south Indian) classical style of music. I am an ardent fan of Indian classical music and I'm committed to preserving and popularizing this art. <br/>
+I am also a violinist and singer in the Carnatic (south Indian) classical style of music and I'm committed to preserving and popularizing this art. <br/>
 [Youtube link to my performances](https://www.youtube.com/playlist?list=PLOqYw2iE3KdzhvCYeVnATlJJZ3kfY6p_X)
+
+I also host a reading group exploring scientific research on meditation, its effects on physiology and wellbeing, and consciousness: [Meditation and Consciouness Reading Group](https://mac-reading-group.github.io)

@@ -6,6 +6,9 @@ permalink: /projects
 
 ## **Preprints** ##
 
+1. [FirstSwap: Pre-Consensus Trade Approvals for Decentralized Market Design](https://arxiv.org/abs/2611.10254) <br/>
+William Diamond, Fatima Elsheimy, Dahlia Malkhi, Geoff Ramseyer, Srivatsan Sridhar
+
 1. [Stingray: Fast Concurrent Transactions Without Consensus](https://arxiv.org/abs/2501.06531) <br/>
 Srivatsan Sridhar, Alberto Sonnino, Lefteris Kokoris-Kogias
 
@@ -16,7 +19,8 @@ Srivatsan Sridhar, Dionysis Zindros, David Tse
 
 1. [BABE: Verifying Proofs on Bitcoin Made 1000x Cheaper](https://eprint.iacr.org/2026/065.pdf) <br/>
 Sanjam Garg, Dimitris Kolonelos, Mikhail Sergeevitch, Srivatsan Sridhar, David Tse <br/>
-*Accepted to Computer and Communications Security (CCS), 2026* <br/>
+*ACM Computer and Communications Security (CCS), 2026* <br/>
+⭐️ Distinguished Paper award<br/>
 
 1. [Consensus Under Adversary Majority Done Right](https://arxiv.org/abs/2411.01689) <br/>
 Srivatsan Sridhar, Ertem Nusret Tas, Joachim Neu, Dionysis Zindros, David Tse <br/>
@@ -24,7 +28,7 @@ Srivatsan Sridhar, Ertem Nusret Tas, Joachim Neu, Dionysis Zindros, David Tse <b
 
 1. [Nakamoto Consensus under Bounded Processing Capacity](https://arxiv.org/abs/2303.09113) <br/>
 Lucianna Kiffer, Joachim Neu, Srivatsan Sridhar, Aviv Zohar, David Tse  <br/>
-*Computer and Communications Security (CCS), 2024* <br/>
+*ACM Computer and Communications Security (CCS), 2024* <br/>
 
 1. [On-Chain Timestamps Are Accurate](https://eprint.iacr.org/2023/1648) <br/>
 Apostolos Tzinas, Srivatsan Sridhar, Dionysis Zindros <br/>
